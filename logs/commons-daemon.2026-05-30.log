@@ -1,0 +1,35 @@
+[2026-05-30 12:02:43] [info]  [ 5568] Commons Daemon procrun (1.0.15.0 64-bit) started
+[2026-05-30 12:02:43] [info]  [ 5568] Service Tomcat8 name Apache Tomcat 8.0 Tomcat8
+[2026-05-30 12:02:43] [info]  [ 5568] Service 'Tomcat8' installed
+[2026-05-30 12:02:43] [info]  [ 5568] Commons Daemon procrun finished
+[2026-05-30 12:02:44] [info]  [ 1536] Commons Daemon procrun (1.0.15.0 64-bit) started
+[2026-05-30 12:02:44] [info]  [ 1536] Updating service...
+[2026-05-30 12:02:44] [info]  [ 1536] Service 'Tomcat8' updated
+[2026-05-30 12:02:44] [info]  [ 1536] Update service finished.
+[2026-05-30 12:02:44] [info]  [ 1536] Commons Daemon procrun finished
+[2026-05-30 12:02:44] [info]  [19152] Commons Daemon procrun (1.0.15.0 64-bit) started
+[2026-05-30 12:02:44] [info]  [19152] Updating service...
+[2026-05-30 12:02:44] [info]  [19152] Service 'Tomcat8' updated
+[2026-05-30 12:02:44] [info]  [19152] Update service finished.
+[2026-05-30 12:02:44] [info]  [19152] Commons Daemon procrun finished
+[2026-05-30 12:02:44] [info]  [17616] Commons Daemon procrun (1.0.15.0 64-bit) started
+[2026-05-30 12:02:44] [info]  [17616] Updating service...
+[2026-05-30 12:02:44] [info]  [17616] Service 'Tomcat8' updated
+[2026-05-30 12:02:44] [info]  [17616] Update service finished.
+[2026-05-30 12:02:44] [info]  [17616] Commons Daemon procrun finished
+[2026-05-30 12:02:47] [info]  [15524] Commons Daemon procrun (1.0.15.0 64-bit) started
+[2026-05-30 12:02:47] [info]  [15524] Running 'Tomcat8' Service...
+[2026-05-30 12:02:47] [info]  [ 7404] Starting service...
+[2026-05-30 12:02:48] [info]  [ 7404] Service started in 1253 ms.
+[2026-05-30 12:06:30] [info]  [11924] Stopping service...
+[2026-05-30 12:06:31] [info]  [11924] Service stop thread completed.
+[2026-05-30 12:06:31] [info]  [15524] Run service finished.
+[2026-05-30 12:06:31] [info]  [15524] Commons Daemon procrun finished
+[2026-05-30 12:06:46] [info]  [15384] Commons Daemon procrun (1.0.15.0 64-bit) started
+[2026-05-30 12:06:46] [info]  [15384] Running 'Tomcat8' Service...
+[2026-05-30 12:06:46] [info]  [17520] Starting service...
+[2026-05-30 12:06:48] [info]  [17520] Service started in 1114 ms.
+[2026-05-30 12:35:05] [info]  [15788] Stopping service...
+[2026-05-30 12:35:06] [info]  [15788] Service stop thread completed.
+[2026-05-30 12:35:06] [info]  [15384] Run service finished.
+[2026-05-30 12:35:06] [info]  [15384] Commons Daemon procrun finished

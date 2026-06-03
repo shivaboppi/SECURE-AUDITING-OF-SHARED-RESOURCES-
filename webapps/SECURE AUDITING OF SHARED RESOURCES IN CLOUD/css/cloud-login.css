@@ -1,0 +1,284 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f8fafc;
+    color:#0f172a;
+}
+
+/* Hero Section */
+
+.hero{
+    height:350px;
+    background:
+    linear-gradient(
+    rgba(15,23,42,.65),
+    rgba(15,23,42,.65)),
+    url('../images/slide1.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+/* Navigation */
+
+nav{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:20px;
+    border-bottom:1px solid #ddd;
+    box-shadow:0 2px 8px rgba(0,0,0,.05);
+}
+
+nav a{
+    text-decoration:none;
+    color:#0f172a;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#2563eb;
+}
+
+nav a.active{
+    color:#2563eb;
+    border-bottom:3px solid #2563eb;
+    padding-bottom:5px;
+}
+
+/* Main Section */
+
+.login-section{
+    display:flex;
+    justify-content:center;
+    padding:60px 20px;
+}
+
+.login-card{
+    width:450px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    border:1px solid #e5e7eb;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.login-card:hover{
+    transform:translateY(-3px);
+}
+
+.login-card h2{
+    text-align:center;
+    margin-bottom:25px;
+    color:#0f172a;
+}
+
+/* Inputs */
+
+.login-card input[type=text],
+.login-card input[type=password],
+.login-card input[type=file],
+.login-card textarea,
+.login-card select{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+}
+
+.login-card textarea{
+    resize:vertical;
+}
+
+.login-card label{
+    font-weight:bold;
+    color:#0f172a;
+}
+
+/* Buttons */
+
+.btn-login{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-bottom:15px;
+}
+
+.btn-reset{
+    background:#64748b;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-left:10px;
+}
+
+.btn-login,
+.btn-reset{
+    text-decoration:none;
+    display:inline-block;
+    transition:.3s;
+}
+
+.btn-login:hover{
+    background:#1d4ed8;
+}
+
+.btn-reset:hover{
+    background:#475569;
+}
+
+/* Dashboard Cards */
+
+.dashboard-card{
+    width:220px;
+    background:#f8fafc;
+    border:1px solid #e5e7eb;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+}
+
+.dashboard-card h3{
+    color:#0f172a;
+    margin-bottom:10px;
+}
+
+.dashboard-card p{
+    word-wrap:break-word;
+    overflow-wrap:break-word;
+    word-break:break-word;
+    font-size:14px;
+    margin-top:10px;
+}
+
+.dashboard-card a{
+    text-decoration:none;
+    background:#2563eb;
+    color:white;
+    padding:10px 18px;
+    border-radius:8px;
+    display:inline-block;
+    margin-top:10px;
+}
+
+/* Profile Page */
+
+.profile-table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.profile-table td{
+    padding:15px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.profile-table td:first-child{
+    font-weight:bold;
+    width:220px;
+    color:#0f172a;
+}
+
+.profile-table td:last-child{
+    color:#475569;
+}
+
+/* Tables */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:25px;
+}
+
+table th{
+    background:#2563eb;
+    color:white;
+    padding:12px;
+    text-align:center;
+}
+
+table td{
+    padding:12px;
+    border:1px solid #e5e7eb;
+    text-align:center;
+    vertical-align:middle;
+    word-break:break-word;
+}
+
+table tr:nth-child(even){
+    background:#f8fafc;
+}
+
+/* Footer */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        gap:15px;
+    }
+
+    .login-card{
+        width:100%;
+    }
+
+    .dashboard-card{
+        width:100%;
+    }
+}
